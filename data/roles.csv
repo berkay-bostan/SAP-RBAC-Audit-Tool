@@ -1,0 +1,11 @@
+role_id,role_name,permissions
+R001,HR_Admin,view_employee_data;edit_employee_data;view_payroll
+R002,Payroll_Create,create_payroll_entry
+R003,Payroll_Approve,approve_payroll_entry
+R004,IT_Support,reset_password;view_system_logs
+R005,Finance_Viewer,view_payroll;view_budget
+R006,Finance_Approver,approve_budget;approve_payroll_entry
+R007,Recruiter,view_candidate_data;edit_candidate_data
+R008,System_Admin,manage_user_roles;view_system_logs;reset_password
+R009,Basic_Employee,view_own_profile
+R010,Manager,view_team_data;approve_leave_request

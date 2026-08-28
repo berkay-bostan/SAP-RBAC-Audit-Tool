@@ -1,0 +1,9 @@
+user_id,username,status,role_id,risk_type,difference,role_count
+U002,mehmet.demir,terminated,R004,Orphaned Account,,
+U006,mustafa.arslan,terminated,R005,Orphaned Account,,
+U002,,,,Dormant Access,110.0,
+U004,,,,Dormant Access,225.0,
+U008,,,,Dormant Access,199.0,
+U014,,,,Dormant Access,235.0,
+U003,,,,SoD Violation,,
+U012,,,,Excessive Privilege,,6.0
